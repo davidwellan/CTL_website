@@ -1,0 +1,1 @@
+Place authentic SVG corporate logos here: sony.svg, otis.svg, halfords.svg, rtx.svg, howies.svg, segro.svg. Missing images fall back to company names. No logo artwork is included because external downloads were unavailable.
